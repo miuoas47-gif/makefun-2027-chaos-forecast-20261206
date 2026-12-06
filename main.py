@@ -19,6 +19,7 @@ FORECAST = (
     "In March 2027, eggs hit $14 a dozen, and my neighbour stares at the "
     "empty shelf and says, 'I used to moan about six bucks.'"
 )
+# The forecast line is fixed text: 123 characters, inside the 140 cap.
 
 
 def main() -> int:
