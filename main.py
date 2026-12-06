@@ -20,11 +20,12 @@ FORECAST = (
     "empty shelf and says, 'I used to moan about six bucks.'"
 )
 # The forecast line is fixed text: 123 characters, inside the 140 cap.
+MAX_CHARS = 140
 
 
 def main() -> int:
-    if len(FORECAST) > 140:
-        raise SystemExit("forecast exceeds 140 characters")
+    if len(FORECAST) > MAX_CHARS:
+        raise SystemExit(f"forecast exceeds {MAX_CHARS} characters")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
